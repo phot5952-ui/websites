@@ -1,6 +1,6 @@
 # User manual
 
-[[toc]]
+[[totc]]
 
 ## Start Shizuku
 
